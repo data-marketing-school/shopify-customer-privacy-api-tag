@@ -185,10 +185,10 @@ if(!customerPrivacy) {
 function run() {
   
   const consentObject = {
-    analytics: data.analyticsConsent,
-    marketing: data.marketingConsent,
-    preferences: data.preferencesConsent,
-    sale_of_data: data.saleOfDataConsent
+    analytics: (data.analyticsConsent == true || data.analyticsConsent == 'true') ? true : false,
+    marketing: (data.marketingConsent == true || data.marketingConsent == 'true') ? true : false,
+    preferences: (data.preferencesConsent == true || data.preferencesConsent == 'true') ? true : false,
+    sale_of_data: (data.saleOfDataConsent == true || data.saleOfDataConsent == 'true') ? true : false,
   };
   
   if(data.metafieldsTable) {
