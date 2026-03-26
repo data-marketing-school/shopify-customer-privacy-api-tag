@@ -1,4 +1,6 @@
 homepage: "https://www.data-marketing-school.com/en"
 versions:
+  - sha: bfeca98da36254bd764db4a88143b6b6e4a07e02
+    changeNotes: Fix string to bool cast
   - sha: b3c0b2f60e1b73a0ba70f389af1f0f5c6f65feec
     changeNotes: First commit.
